@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cimarovlogs — explore postgraduate, diploma and professional study programmes.">
+  <title>Cimarovlogs | Study & Career</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Cimarovlogs home">
+      <span class="brand-mark">C<span>V</span></span>
+      <span class="brand-name">CIMARO<span>VLOGS</span><small>LEARN • GROW • ACHIEVE</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a>
+      <a href="#programs">Programs</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-cta">Contact us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shape shape-one"></div><div class="hero-shape shape-two"></div>
+      <div class="hero-content">
+        <span class="eyebrow"><span class="dot"></span> YOUR NEXT CHAPTER STARTS HERE</span>
+        <h1>Build your future.<br><span>Advance your career.</span></h1>
+        <p>Explore postgraduate and professional study programmes, discover new skills, and take the next step toward your goals.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#programs">Explore programmes <span>→</span></a>
+          <a class="button button-outline" href="#about">Learn more</a>
+        </div>
+        <div class="hero-note"><span>✦</span> Knowledge opens doors. Make your next move count.</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div>
+        <div class="art-card">
+          <div class="art-icon">✦</div>
+          <div class="art-line long"></div><div class="art-line"></div>
+          <div class="art-stat"><strong>01</strong><span>Start learning today</span></div>
+        </div>
+        <div class="floating-tag tag-top">✧ Explore opportunities</div>
+        <div class="floating-tag tag-bottom">↗ Move forward</div>
+      </div>
+    </section>
+
+    <section class="program-section" id="programs">
+      <div class="section-heading">
+        <div><span class="eyebrow blue-eyebrow">FIND YOUR PATH</span><h2>Explore <span>programmes</span></h2>
+        <p>Browse the study areas shown in the University of Burაო programme posters.</p></div>
+        <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search programmes..." aria-label="Search programmes"></div>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">All programmes</button>
+        <button class="filter" data-filter="business">Business & Economics</button>
+        <button class="filter" data-filter="diploma">Diploma</button>
+        <button class="filter" data-filter="technology">Technology</button>
+        <button class="filter" data-filter="education">Education</button>
+        <button class="filter" data-filter="health">Health</button>
+        <button class="filter" data-filter="law">Law</button>
+        <button class="filter" data-filter="science">Natural Sciences</button>
+        <button class="filter" data-filter="social">Social Sciences</button>
+        <button class="filter" data-filter="islamic">Sharia & Islamic</button>
+      </div>
+      <div class="program-grid" id="programGrid"></div>
+      <p class="no-results" id="noResults" hidden>No programmes match your search. Try another keyword.</p>
+      <p class="disclaimer">Programme names are presented for information based on the supplied posters. Please confirm entry requirements, fees, availability and application dates directly with the institution.</p>
+    </section>
+
+    <section class="feature-band" id="about">
+      <div class="feature-copy"><span class="eyebrow">ABOUT CIMAROVLOGS</span><h2>Ideas that inspire.<br><span>Knowledge that moves you.</span></h2>
+      <p>Cimarovlogs is a digital learning and information platform concept designed to help visitors explore education, technology and career opportunities.</p>
+      <a href="#contact" class="button button-light">Get in touch <span>→</span></a></div>
+      <div class="feature-points">
+        <div><b>01</b><span>Explore learning paths</span></div>
+        <div><b>02</b><span>Discover new opportunities</span></div>
+        <div><b>03</b><span>Take your next step</span></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div><span class="eyebrow blue-eyebrow">LET'S CONNECT</span><h2>Ready to take the <span>next step?</span></h2><p>Contact us for information or questions about this website.</p></div>
+      <a class="button button-primary whatsapp" href="https://wa.me/252633276270" target="_blank" rel="noopener">☏ Chat on WhatsApp <span>→</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">C<span>V</span></span><span class="brand-name">CIMARO<span>VLOGS</span><small>LEARN • GROW • ACHIEVE</small></span></a>
+    <p>© <span id="year"></span> Cimarovlogs. All rights reserved.</p>
+    <div class="footer-links"><a href="#home">Home</a><a href="#programs">Programmes</a><a href="#contact">Contact</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
